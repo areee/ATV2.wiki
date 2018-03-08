@@ -1,7 +1,7 @@
 # Videoeditointi Adobe Premiere Elements 10 -ohjelmalla
 ## Tehtäviä
 
-**Yhteinen Premiere Elements -harjoitus**
+### Yhteinen Premiere Elements -harjoitus
 
 1. **Lataa muutama lyhyt videoklippi** Premiere Elementsiin.
 2. **Lisää videoklipit peräkanaa aikajanalle.** Miltä lopullinen video näyttää?
@@ -11,7 +11,7 @@
    2. Videon päällä näkyviä tekstejä
    3. Lopputekstit
 
-**Itsenäiset tuntitehtävät**
+### Itsenäiset tuntitehtävät
 
 1. Kokeile: **asettele videoklippejä eri videoriveille** siten, että klippien alku- ja loppukohdat ovat hieman päällekkäin. Miltä lopputulos näyttää?
 2. **Jaa videoklippejä useampaan osaan.** Voit käyttää tähän **Split Clip** -työkalua.
