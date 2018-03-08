@@ -1,6 +1,5 @@
-# Videoeditointi
-## Videoeditointi Adobe Premiere Elements 10 -ohjelmalla
-### Tehtäviä
+# Videoeditointi Adobe Premiere Elements 10 -ohjelmalla
+## Tehtäviä
 
 **Yhteinen Premiere Elements -harjoitus**
 
@@ -20,7 +19,7 @@
 4. **Hae netistä tekijänoikeusvapaata musiikkia** (hyvä lähde esim. [http://freemusicarchive.org/](http://freemusicarchive.org/)).
     - **Lisää ääniklipit omalle ääniriville.** Leikkaa musiikkia tarvittaessa lyhyemmäksi.
 
-### Avuksi ja tiedonlähteeksi: Adobe Premiere Elements 10 -aiheisia linkkejä
+## Avuksi ja tiedonlähteeksi: Adobe Premiere Elements 10 -aiheisia linkkejä
 - englanninkielisiä oppaita:
   - Using ADOBE® PREMIERE® ELEMENTS 10 -opas ([PDF](http://static.highspeedbackbone.net/pdf/Adobe%20Premiere%20Elements%2010%20Help.pdf))
   - Adobe Premiere Elements 10 Classroom in a Book: [Getting Ready to Edit](http://www.peachpit.com/articles/article.aspx?p=1749596)
