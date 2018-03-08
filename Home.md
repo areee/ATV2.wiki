@@ -1,1 +1,1 @@
-Tervetuloa ATV2-wikiin!
+Tervetuloa ATV2-wikiin! Valitse etsimäsi wiki-sivu sivun oikean laidan navigaatiopalkista.
