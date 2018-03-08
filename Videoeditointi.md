@@ -14,7 +14,7 @@
 ### Itsenäiset tuntitehtävät
 
 1. Kokeile: **asettele videoklippejä eri videoriveille** siten, että klippien alku- ja loppukohdat ovat hieman päällekkäin. Miltä lopputulos näyttää?
-2. **Jaa videoklippejä useampaan osaan.** Voit käyttää tähän **Split Clip** -työkalua.
+2. **Jaa videoklippejä useampaan osaan.** Voit käyttää tähän **Split Clip** -työkalua. ![](https://github.com/areee/ATV2/blob/master/split_clip_tool.png)
 3. **Leikkaa videoklippejä lyhyemmiksi.**
 4. **Hae netistä tekijänoikeusvapaata musiikkia** (hyvä lähde esim. [http://freemusicarchive.org/](http://freemusicarchive.org/)).
     - **Lisää ääniklipit omalle ääniriville.** Leikkaa musiikkia tarvittaessa lyhyemmäksi.
