@@ -1,6 +1,8 @@
 # Kuvankäsittelyn koonti GIMPiä käyttäen
-## Tehtäviä
-Tehtävien tavoitteena on kerrata aiemmilla tunneilla opittuja kuvankäsittelyn niksejä käyttäen PhotoShopista tuttuja toimintoja ja työkaluja GIMPissä.
+## Tehtäviä 
+Tehtävien tavoitteena on kerrata aiemmilla tunneilla opittuja kuvankäsittelyn niksejä käyttäen Photoshopista tuttuja toimintoja ja työkaluja GIMPissä. 
+
+![GIMP-ohjelman logo](https://github.com/areee/ATV2/blob/master/wilber-big.png)
 
 ## Yhteinen tehtävä: levynkansi Pariisin Kevät -yhtyeelle
 Tehdään uusi levynkansi Pariisin kevät -yhtyeelle:
@@ -27,7 +29,7 @@ Tehdään uusi levynkansi Pariisin kevät -yhtyeelle:
    - skaalaus- ja siirtotyökalut
 
 ## Sway-esitykset
-- [Kooste ryhmän tekemistä Sway-esityksistä](http://8-4atv1-1718.wikispaces.com/file/view/4ATV2.1%20%E2%80%93%20Kuvank%C3%A4sittelyesitykset.pdf/627247415/4ATV2.1%20%E2%80%93%20Kuvank%C3%A4sittelyesitykset.pdf)
+- [Kooste ryhmän tekemistä Sway-esityksistä](https://github.com/areee/ATV2/blob/master/4ATV2.1%20%E2%80%93%20Kuvank%C3%A4sittelyesitykset.pdf)
 
 ***
 
