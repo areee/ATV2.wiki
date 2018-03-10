@@ -1,5 +1,5 @@
 # Videoeditointi Adobe Premiere Elements 10 -ohjelmalla
-## Tehtäviä
+## Tehtäviä torstain (8.3.) tunnille
 
 ### Yhteinen Premiere Elements -harjoitus
 
@@ -18,6 +18,28 @@
 3. **Leikkaa videoklippejä lyhyemmiksi.**
 4. **Hae netistä tekijänoikeusvapaata musiikkia** (hyvä lähde esim. [http://freemusicarchive.org/](http://freemusicarchive.org/)).
     - **Lisää ääniklipit omalle ääniriville.** Leikkaa musiikkia tarvittaessa lyhyemmäksi.
+
+
+## Tehtäviä perjantain (9.3.) tunnille
+
+1. Luo uusi projekti, aiheena **luontovideo**.
+2. Hae projektia varten muutamia seuraavista videoista:
+   1. [Delfiinit uimassa](https://www.videvo.net/video/dolphin-pod/4073/)
+   2. [Kilpikonna uimassa](https://www.videvo.net/video/green-turtle/5503/)
+   3. [Koira natustelee palloa](https://www.videvo.net/video/dog-chewing-tennis-ball/6649/)
+   4. [Joutsenet uivat](https://www.videvo.net/video/swans-swimming-down-lake/1715/)
+3. Hae projektia varten netistä myös **muutamia tavallisia, tekijänoikeusvapaita ja luontoaiheisia valokuvia** (eli still-kuvia):
+   - [Eläinkuvia](https://www.pexels.com/search/animal/)
+4. Lisää videot ja kuvat projektiin.
+5. Tee ainakin seuraavat toimenpiteet (katsotaan osa yhdessä läpi):
+   1. Still-kuvien lisääminen ja tehosteeksi pan & zoom.
+   2. Timelinen renderöinti.
+   3. Videoiden toistonopeuden muuttaminen nopeammaksi ja hitaammaksi.
+   4. Video nurinpäin.
+   5. Saman videoklipin kopioiminen moneen kertaan timelinelle.
+   6. Videon vieminen lopulliseksi videoksi.
+
+***
 
 ## Avuksi ja tiedonlähteeksi: Adobe Premiere Elements 10 -aiheisia linkkejä
 - englanninkielisiä oppaita:
