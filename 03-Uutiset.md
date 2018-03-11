@@ -1,0 +1,78 @@
+# Videojournalismi ja uutiset
+
+## Projektityö
+- Tehdään projektiryhmissä uutisjuttu, joka koostuu **haastatteluista, kuvituskuvasta, grafiikasta, juonnoista ja tiedoista** juttuun liittyen.
+   - **Videon keston** tulee olla enintään **3 minuuttia**.
+   - **Editointi** toteutetaan _Adobe Premiere Elementsillä_.
+   - **Aiheen** tulee olla uutisellinen ja faktaperusteinen.
+
+
+### Ryhmät
+- **Jakaannutaan kolmeen ryhmään**: kahteen ryhmään tulee **3** ja yhteen **4 jäsentä**.
+- **Kokoonnutaan** ryhmittäin yhden työpöytäryhmittymän ääreen.
+- Jokaisessa ryhmässä toimii **projektin johtaja**, joka huolehtii, että projekti valmistuu tämän viikon toisen kaksoistunnin (perjantaina 16.3.) puoliväliin mennessä.
+
+### Projektin aloitus
+- Pohditaan yhdessä, mitä rooleja uutisen teossa tarvitaan.
+- Ryhmä jakaa alustavasti työvastuuta ryhmän jäsenille.
+  - Kaikki yhteisvastuussa työn valmistumisesta kuitenkin!
+  - Valitaan projektin johtaja ryhmästä.
+- Ryhmä suunnittelee, millaisen uutisen he tahtovat tehdä.
+  - Kalusto, eli tarvittavat **välineet**
+  - **Aikataulu** “karkea”
+  - **Aihe**
+  - **Sisällön** miettiminen
+  - Mitä **kuvaa** juttuun tarvitaan?
+
+### Oman aiheen valinta
+- Kun oma aihe alkaa hahmottua, ilmoitetaan se opettajille.
+  - Oma aihe tulisi liittyä Norssiin ja kouluun.
+- Ryhmän vastuuhenkilö palauttaa opettajalle tiedon ryhmän aiheesta ja karkeasta suunnitelmasta toteutukseen.
+- Omasta aiheesta kirjoitetaan ylös asioita, jotta muistetaan mitä ollaan tekemässä.
+  - Ketä haastatellaan?
+  - Kirjataan haastateltava ylös, vaikka ei oltaisi pystytty tällä tunnilla sopimaan.
+
+### Omaan aiheeseen liittyvän materiaalin kuvaaminen
+- Kuvataan jo hieman kuvituskuvaa uutista varten.
+
+
+### Haastattelujen sopiminen
+- Ryhmä päättää haastattelun aiheen ja haastateltavan, ja sopii haastatteluajan seuraavalle tunnille, eli t torstaiaamulle.
+- Haastattelukysymysten suunnittelu.
+- Uutisen rakenne ja mikä on mielenkiintoista:
+   - Uutinen vastaa kysymyksiin:
+      - Mitä?
+      - Miten?
+      - Missä?
+      - Milloin?
+      - Miksi?
+
+### Kotitehtävä
+- Sopikaa viimeistään seuraavalle tunnille haastatteluaika haastateltavan kanssa.
+
+***
+
+## Linkkejä ideoinnin tueksi
+### Tunnilla katsotut videot:
+- [Kurkista Yle Uutisten kulisseihin](https://areena.yle.fi/1-2137774)
+- [Matti Rönkä kertoo mikä on uutinen](https://areena.yle.fi/1-2137650)
+
+### Muita hyödyllisiä juttuja uutisvideoista
+- [Kun omiin silmiin ei voi enää luottaa – näin sinua huijataan liikkuvalla kuvalla](https://yle.fi/uutiset/3-9464168)
+- [Näin meitä huijataan](https://yle.fi/uutiset/osasto/uutisluokka/nain_meita_huijataan/9262249)
+   - [Näin jäljität videohuijauksen verkossa](https://yle.fi/uutiset/osasto/uutisluokka/nain_jaljitat_videohuijauksen_verkossa/9590639)
+- [Uutistoimittajan päivä](https://areena.yle.fi/1-2139996)
+- [Robottikamera hiipi yllättäen kuvan poikki pääuutisissa – meteorologi pysyi viileänä](https://yle.fi/uutiset/3-8040164)
+- [Opettaja: näillä ohjeilla teet hyvän videon – katso Yle Uutisluokan opetusvideot](https://yle.fi/uutiset/osasto/uutisluokka/opettaja_nailla_ohjeilla_teet_hyvan_videon__katso_yle_uutisluokan_opetusvideot/9347161)
+- [Pikakurssi tähtitoimittajaksi - ohjeet sarjakuvana](https://yle.fi/uutiset/osasto/uutisluokka/pikakurssi_tahtitoimittajaksi_-_ohjeet_sarjakuvana/7632675)
+
+## Pohdittavaa
+- Mikä on uutinen? Millainen on uutisen rakenne?
+- Millaisia uutislähteitä tiedät?
+- Mikä tekee videosta uutisen? Miksi videokuvaa kannattaa käyttää uutisissa?
+- Mitä hyviä ja huonoja puolia videopohjaisessa uutisoinnissa on?
+- Mitä uusia videopohjaisia osallistavia menetelmiä videotuotannossa voi käyttää?
+- Mitä on mediakriittisyys? Mitä hyviä ja huonoja puolia videomanipulaatiossa ja lavastamisessa on?
+- Millaista yhteistyötä videotuotannossa tehdään?
+    - Millaisia toimijoita siihen liittyy?
+- Millaisia työntekorooleja uutisen tekoon liittyy?
