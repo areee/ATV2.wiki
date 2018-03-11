@@ -37,7 +37,7 @@
 
 
 ### Haastattelujen sopiminen
-- Ryhmä päättää haastattelun aiheen ja haastateltavan, ja sopii haastatteluajan seuraavalle tunnille, eli t torstaiaamulle.
+- Ryhmä päättää haastattelun aiheen ja haastateltavan, ja sopii haastatteluajan seuraavalle tunnille, eli torstaiaamulle.
 - Haastattelukysymysten suunnittelu.
 - Uutisen rakenne ja mikä on mielenkiintoista:
    - Uutinen vastaa kysymyksiin:
