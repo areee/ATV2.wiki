@@ -1,5 +1,7 @@
 # Videojournalismi ja uutiset
 
+![käsitetaulukko](https://github.com/areee/ATV2/blob/master/kasitetaulukko.png)
+
 ## Projektityö
 - Tehdään projektiryhmissä uutisjuttu, joka koostuu **haastatteluista, kuvituskuvasta, grafiikasta, juonnoista ja tiedoista** juttuun liittyen.
    - **Videon keston** tulee olla **1–3 minuuttia**.
