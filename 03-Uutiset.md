@@ -9,7 +9,7 @@
 ## Projektityö
 - Tehdään projektiryhmissä uutisjuttu, joka koostuu **haastatteluista, kuvituskuvasta, grafiikasta, juonnoista ja tiedoista** juttuun liittyen.
    - **Videon keston** tulee olla **1–3 minuuttia**.
-   - **Editointi** toteutetaan _Adobe Premiere Elementsillä_.
+   - **Editointi** toteutetaan millä tahansa ryhmän valitsemalla videoeditorilla.
    - **Aiheen** tulee olla uutisellinen ja faktaperusteinen.
 
 
