@@ -1,5 +1,7 @@
 # Videojournalismi ja uutiset
 
+### Uutissivustoihin liittyvää sanastoa:
+
 | Käsite        | Selitys       |
 |:-------------:|---------------|
 | Video         | Sähköiseen tallennukseen perustuva audiovisuaalinen viestintämuoto tai väline. Yleisön kannalta videotekniikka mahdollistaa aikasiirron eli lähetystä myöhemmän ohjelman seuraamisen. Videoteknologia on paitsi vaikuttanut median tuotantoon ja vastaanottoon, myös muokannut audiovisuaalisen tuotannon estetiikkaa.|
@@ -10,13 +12,14 @@
 | Mediakriittisyys| Kyky suhtautua kriittisesti lehdistössä ja muissa medioissa esitettyihin tietoihin ja näkemyksiin.
 | Satanen       | Sataprosenttisesti kuvausalan täyttävä kuvauskohde. Esimerkiksi kuvituskuvaa juttuun.|
 
-![käsitetaulukko](https://github.com/areee/ATV2/blob/master/kasitetaulukko.png)
+### Wikin osoite:
+- areee.github.io/a
+    - _03 Uutiset_
 
-**Wiki:** areee.github.io/a
-
--> 03 Uutiset
+***
 
 ## Projektityö
+### Yleistä
 - Tehdään projektiryhmissä uutisjuttu, joka koostuu **haastatteluista, kuvituskuvasta, grafiikasta, juonnoista ja tiedoista** juttuun liittyen.
    - **Videon keston** tulee olla **1–3 minuuttia**.
    - **Editointi** toteutetaan millä tahansa ryhmän valitsemalla videoeditorilla.
@@ -24,9 +27,14 @@
 
 
 ### Ryhmät
-- **Jakaannutaan kolmeen ryhmään**: kahteen ryhmään tulee **3** ja yhteen **4 jäsentä**.
+- **Jakaannutaan kolmeen ryhmään**: kahteen ryhmään tulee **4** ja yhteen **3 jäsentä**.
 - **Kokoonnutaan** ryhmittäin yhden työpöytäryhmittymän ääreen.
+     - Ryhmät siis: **punaiset, siniset** ja **harmaat**.
 - Jokaisessa ryhmässä toimii **projektin johtaja**, joka huolehtii, että projekti valmistuu tämän viikon toisen kaksoistunnin (perjantaina 16.3.) puoliväliin mennessä.
+
+***
+
+## Maanantain 12.3. oppitunnit
 
 ### Projektin aloitus
 - Pohditaan yhdessä, mitä rooleja uutisen teossa tarvitaan.
@@ -51,7 +59,6 @@
 ### Omaan aiheeseen liittyvän materiaalin kuvaaminen
 - Kuvataan jo hieman kuvituskuvaa uutista varten.
 
-
 ### Haastattelujen sopiminen
 - Ryhmä päättää haastattelun aiheen ja haastateltavan, ja sopii haastatteluajan seuraavalle tunnille, eli torstaiaamulle.
 - Haastattelukysymysten suunnittelu.
@@ -63,17 +70,32 @@
       - Milloin?
       - Miksi?
 
-### Kotitehtävä
+### Kotitehtävä:
 - Sopikaa viimeistään seuraavalle tunnille haastatteluaika haastateltavan kanssa.
 
 ***
 
+## Torstain 15.3. tunti
+
+### Oppitunnin jälkeen jokaisella pöytäryhmällä tulee olla valmiina:
+- Haastattelu
+- Videomateriaali
+- Uutisgrafiikka
+- Projektidokumentointi
+- Metatiedot projektista
+- Editointiprojektin luominen ja tallentaminen
+- Editoinnin aloittaminen.
+
+***
+
 ## Linkkejä ideoinnin tueksi
-### Tunnilla katsotut videot:
+### Tunneilla katsottuja videoita:
 - [Kurkista Yle Uutisten kulisseihin](https://areena.yle.fi/1-2137774)
 - [Matti Rönkä kertoo mikä on uutinen](https://areena.yle.fi/1-2137650)
+- [Opettaja: näillä ohjeilla teet hyvän videon – katso Yle Uutisluokan opetusvideot](https://yle.fi/uutiset/osasto/uutisluokka/opettaja_nailla_ohjeilla_teet_hyvan_videon__katso_yle_uutisluokan_opetusvideot/9347161)
+    - video _Mediat haltuun: vinkit parempaan kuvaamiseen_
 
-### Muita hyödyllisiä juttuja uutisvideoista
+### Muita juttuja uutisvideoista:
 - [Kun omiin silmiin ei voi enää luottaa – näin sinua huijataan liikkuvalla kuvalla](https://yle.fi/uutiset/3-9464168)
 - [Näin meitä huijataan](https://yle.fi/uutiset/osasto/uutisluokka/nain_meita_huijataan/9262249)
    - [Näin jäljität videohuijauksen verkossa](https://yle.fi/uutiset/osasto/uutisluokka/nain_jaljitat_videohuijauksen_verkossa/9590639)
