@@ -12,9 +12,8 @@
 | Mediakriittisyys| Kyky suhtautua kriittisesti lehdistössä ja muissa medioissa esitettyihin tietoihin ja näkemyksiin.
 | Satanen       | Sataprosenttisesti kuvausalan täyttävä kuvauskohde. Esimerkiksi kuvituskuvaa juttuun.|
 
-### Wikin osoite:
-- areee.github.io/a
-    - _03 Uutiset_
+### Lyhytosoite uutiswikiin:
+- areee.github.io/wiki
 
 ***
 
