@@ -13,7 +13,7 @@
 | Satanen       | Sataprosenttisesti kuvausalan täyttävä kuvauskohde. Esimerkiksi kuvituskuvaa juttuun.|
 
 ### Lyhytosoite uutiswikiin:
-- areee.github.io/wiki
+- **areee.github.io/wiki**
 
 ***
 
