@@ -2,7 +2,7 @@ Tervetuloa ATV2-wikiin! Valitse etsimäsi wiki-sivu sivun oikean laidan navigaat
 
 | Ajankohta     | Aihe                                           |
 |:-------------:|------------------------------------------------|
-| ma 5.3.2018   | Kuvankäsittely _GIMP_illä                      |
+| ma 5.3.2018   | Kuvankäsittely _GIMP_:llä                      |
 | to 8.3.2018   | Videoeditointi _Adobe Premiere Elements 10_:llä|
 | pe 9.3.2018   | Videoeditointi _Adobe Premiere Elements 10_:llä|
 | ma 12.3.2018  | Videojournalismi ja uutiset (ideointi)         |
