@@ -1,5 +1,15 @@
 # Videojournalismi ja uutiset
 
+| Käsite        | Selitys       |
+|:-------------:|---------------|
+| Video         | Sähköiseen tallennukseen perustuva audiovisuaalinen viestintämuoto tai väline. Yleisön kannalta videotekniikka mahdollistaa aikasiirron eli lähetystä myöhemmän ohjelman seuraamisen. Videoteknologia on paitsi vaikuttanut median tuotantoon ja vastaanottoon, myös muokannut audiovisuaalisen tuotannon estetiikkaa.|
+| Responsiivinen| Responsiivisuudella tarkoitetaan yksinkertaisesti mukautuvuutta. Responsiivisesti toteutettu sivusto tunnistaa käytettävän laitteen ja mukauttaa sisällön, ulkoasun ja erilaiset toiminnallisuudet automaattisesti käytettävän laitteen mukaan, joten erilliset mobiilisivustot ja saman sisällön päivittäminen useaan paikkaan on onneksi historiaa.|
+| Uutinen       | Uutinen (uutiset) tarkoittaa uutta tietoa ajankohtaisista asioista. Uutisia voidaan jakaa usealla eri tavalla, muun muassa sanomalehden, television, radion, matkapuhelimen ja internetin välityksellä. Yhteistä näille kaikille on se, että ne ovat joukkotiedotusvälineitä, joilla voidaan viestiä suurille joukoille toistuvasti. Uutisointi on journalismia, joka tyypillisesti kirjoitetaan tai esitetään uutisten kaltaisella tyylillä. Useimmiten toimittajat ensin tutkivat uutisten taustat ja esittävät ne sitten yleisölle totuudenmukaisesti tarkoituksenmukaisessa muodossaan. Jos uutisella halutaan muokata kohteen mielipidettä (totuudenmukaisella tai valheellisella aineistolla), on kyse propagandasta.|
+| Manipulaatio  | Ihmisten ohjailu viestimien suomia mahdollisuuksia hyväksi käyttäen. Manipulaatiolle on ominaista omiin tavoiteisiin ja päämääriin keskittyminen. Termi on yleensä kielteisesti sävyttynyt ja sitä käytetään poliittisessa kielenkäytössä, mielipiteen muodostuksessa ja sosiaalisessa vaikuttamisessa.|
+| Projekti      | Projekti on tarkkaan suunniteltu hanke tietyn päämäärän saavuttamiseksi. Projekti poikkeaa monista muista toiminnan organisointitavoista erityisesti päämääräsuuntautuneisuutensa, väliaikaisuutensa ja ainutkertaisuutensa vuoksi. Projekteilla on tarkkaan määritelty alku, loppu ja aikataulu toteutusta varten.|
+| Mediakriittisyys| Kyky suhtautua kriittisesti lehdistössä ja muissa medioissa esitettyihin tietoihin ja näkemyksiin.
+| Satanen       | Sataprosenttisesti kuvausalan täyttävä kuvauskohde. Esimerkiksi kuvituskuvaa juttuun.|
+
 ![käsitetaulukko](https://github.com/areee/ATV2/blob/master/kasitetaulukko.png)
 
 **Wiki:** areee.github.io/a
