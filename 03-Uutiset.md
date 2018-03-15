@@ -28,7 +28,7 @@
 ### Ryhmät
 - **Jakaannutaan kolmeen ryhmään**: kahteen ryhmään tulee **4** ja yhteen **3 jäsentä**.
 - **Kokoonnutaan** ryhmittäin yhden työpöytäryhmittymän ääreen.
-     - Ryhmät siis: **punaiset, siniset** ja **harmaat**.
+     - Ryhmät siis: **punaiset, siniset** ja **vihreät**.
 - Jokaisessa ryhmässä toimii **projektin johtaja**, joka huolehtii, että projekti valmistuu tämän viikon toisen kaksoistunnin (perjantaina 16.3.) puoliväliin mennessä.
 
 ***
