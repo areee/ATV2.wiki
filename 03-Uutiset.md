@@ -87,12 +87,27 @@
 
 ***
 
+## Perjantain 16.3. tunti
+
+### Päivän aikataulu:
+- Ensimmäisen tunnin aluksi: viimeistelkää video- ja äänimateriaalin taltiointi.
+- Aloittakaa/jatkakaa editointia, viimeistään puoli yhdeksältä tulee jokaisen ryhmän olla editoimassa uutistaan.
+- Uutisen editoinnista:
+     - Jokainen osallistuu editointiin, lisätkää videoon jokin tieto siitä kuka minkäkin osion on editoinut (esim videon alalaitaan editoijan nimi, joka vaihtuu kun editoijan osuus päättyy).
+     - Uutisen tulee olla kestoltaan 1–3 minuuttia, se koostuu kuvituskuvasta sekä haastatteluista + muista mahdollisista materiaaleista.
+- 9.15 Viimeiset viilaukset.
+- 9.30 Palautus
+     - Palauttakaa työnne, ja tekemänne suunnitelma koulun N-verkkolevylle: **Opettajan** kansioon, luokaa ryhmälle oman pöytäryhmänne värin mukaan nimetty kansio. Laittakaa kansioon editoimanne uutinen, sekä ensimmäisellä tunnilla tehty suunnitelma työstä. Kansioon voi myös laittaa haastattelukysymyksiä tms. aiheeseen liittyviä dokumentteja, jos teitte sellaisia. 
+
+***
+
 ## Linkkejä ideoinnin tueksi
 ### Tunneilla katsottuja videoita:
 - [Kurkista Yle Uutisten kulisseihin](https://areena.yle.fi/1-2137774)
 - [Matti Rönkä kertoo mikä on uutinen](https://areena.yle.fi/1-2137650)
 - [Opettaja: näillä ohjeilla teet hyvän videon – katso Yle Uutisluokan opetusvideot](https://yle.fi/uutiset/osasto/uutisluokka/opettaja_nailla_ohjeilla_teet_hyvan_videon__katso_yle_uutisluokan_opetusvideot/9347161)
-    - video _Mediat haltuun: vinkit parempaan kuvaamiseen_
+    - video _Mediat haltuun: Vinkit parempaan kuvaamiseen_
+    - video _Mediat haltuun: Editointi on tiivistämistä_
 
 ### Muita juttuja uutisvideoista:
 - [Kun omiin silmiin ei voi enää luottaa – näin sinua huijataan liikkuvalla kuvalla](https://yle.fi/uutiset/3-9464168)
@@ -104,6 +119,8 @@
 - [Pikakurssi tähtitoimittajaksi - ohjeet sarjakuvana](https://yle.fi/uutiset/osasto/uutisluokka/pikakurssi_tahtitoimittajaksi_-_ohjeet_sarjakuvana/7632675)
 - [YouTube-sensaatio ”Green Screen Granma”: eläkkeellä oleva insinööri tehtailee avaruusseikkailuja ja ui meressä (video)](https://www.tekniikkatalous.fi/maailmalta/youtube-sensaatio-green-screen-granma-elakkeella-oleva-insinoori-tehtailee-avaruusseikkailuja-ja-ui-meressa-video-6659657)
 - [Green screen - before and after](https://www.youtube.com/watch?v=mUIFZ8wCnvM)
+- [Green screen tutorial](https://www.youtube.com/watch?v=Svmtkr8TUWk)
+- [Split screen tutorial](https://www.youtube.com/watch?v=ikHKk-zQoyk)
 
 ***
 
