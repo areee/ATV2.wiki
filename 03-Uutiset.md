@@ -103,6 +103,7 @@
 - [Opettaja: näillä ohjeilla teet hyvän videon – katso Yle Uutisluokan opetusvideot](https://yle.fi/uutiset/osasto/uutisluokka/opettaja_nailla_ohjeilla_teet_hyvan_videon__katso_yle_uutisluokan_opetusvideot/9347161)
 - [Pikakurssi tähtitoimittajaksi - ohjeet sarjakuvana](https://yle.fi/uutiset/osasto/uutisluokka/pikakurssi_tahtitoimittajaksi_-_ohjeet_sarjakuvana/7632675)
 - [YouTube-sensaatio ”Green Screen Granma”: eläkkeellä oleva insinööri tehtailee avaruusseikkailuja ja ui meressä (video)](https://www.tekniikkatalous.fi/maailmalta/youtube-sensaatio-green-screen-granma-elakkeella-oleva-insinoori-tehtailee-avaruusseikkailuja-ja-ui-meressa-video-6659657)
+- [Green screen - before and after](https://www.youtube.com/watch?v=mUIFZ8wCnvM)
 
 ***
 
