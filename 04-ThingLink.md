@@ -34,6 +34,6 @@ Kuva kertoo enemmän kuin tuhat sanaa.
 
 
 # Linkkejä
-[Kirjaudu ThingLinkiin](https://www.thinglink.com/login)
-[Lisää karttoja Kansalaisen karttapaikasta](https://asiointi.maanmittauslaitos.fi/karttapaikka/)
-[Video digikameran toiminnasta](https://www.youtube.com/watch?v=_qLV6Bk_Nwk)
+1. [Kirjaudu ThingLinkiin](https://www.thinglink.com/login)
+2. [Lisää karttoja Kansalaisen karttapaikasta](https://asiointi.maanmittauslaitos.fi/karttapaikka/)
+3. [Video digikameran toiminnasta](https://www.youtube.com/watch?v=_qLV6Bk_Nwk)
