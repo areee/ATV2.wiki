@@ -23,3 +23,17 @@ Digitaalinen valokuva on digitaalikameran matriisikennolle valotettu fotonien va
 Digitaalisen valokuvan matriisirakenne.
 
 Digitaaliset kuvat erilaisine tallennusformaatteineen alkoivat yleistyä erilaisten kuvankäsittely- ja kuvanteko-ohjelmien kehityttyä. Digitaalisen kuva-aineiston määrä kasvoi 1980-luvulta alkaen, kun kuvanlukijat eli skannerit sekä digitaaliset valokuvauskamerat sekä myöhemmin digitaaliset videokamerat ilmestyivät kulutustavaramarkkinoille.
+# Digitaalisten kuvien vuorovaikutteisuuden lisääminen
+Kuva kertoo enemmän kuin tuhat sanaa.
+
+* Vuorovaikutteinen kuva kertoo katsojalleen vielä enemmän. 
+* Katsoja pystyy hakemaan kuvasta lisätietoja oman mielenkiintonsa mukaan.
+* Kätevää esimerkiksi kauppakeskuksissa, liikenteen solmukohdissa, huvipuistoissa ja tapahtumissa, joissa ihmiset haluavat löytää tietyn kohteen suurelta alueelta.
+
+### Tuntitehtävä
+
+
+# Linkkejä
+[Kirjaudu ThingLinkiin](https://www.thinglink.com/login)
+[Lisää karttoja Kansalaisen karttapaikasta](https://asiointi.maanmittauslaitos.fi/karttapaikka/)
+[Video digikameran toiminnasta](https://www.youtube.com/watch?v=_qLV6Bk_Nwk)
