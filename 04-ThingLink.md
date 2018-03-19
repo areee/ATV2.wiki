@@ -15,7 +15,11 @@ Joseph Nicéphore Niépcen 1826 ottama heliografia on vanhin säilynyt valokuva
 Kaksiulotteisen kuvan ulottuvuudet ovat korkeus ja leveys ja sellaisen kuvan syvyys on aina illuusio. Syvyyden esittämiseksi on historian aikana kehitetty erilaisia keinoja, joista eräs on perspektiivi.
 ### Analoginen ja digitaalinen kuva
 Analoginen ja digitaalinen ovat tietotekniikan käsitteitä, joilla kuvataan informaation eli signaalien välittymistä siirtoteitä eli kuljetusväyliä pitkin tiedonsiirtojärjestelmissä. Kuva voidaan tallentaa analogisin tai digitaalisin menetelmin ja se voidaan synnyttää, siirtää ja sitä voi muokata näillä järjestelmillä.
-![](https://fi.wikipedia.org/wiki/Digitaalinen_valokuva#/media/File:Reflex_camera_numeric.svg)
+![Digitaalikamera](https://upload.wikimedia.org/wikipedia/commons/3/31/Reflex_camera_numeric.svg)
 Digitaalinen valokuva on digitaalikameran matriisikennolle valotettu fotonien varausta ilmaiseva digitaalinen tiedosto, jota voidaan tarkastella esimerkiksi tietokoneen näytöllä.
+
+![Digitaalisen valokuvan matriisirakenne](https://upload.wikimedia.org/wikipedia/commons/d/df/Image_carte_de_points.png)
+
+Digitaalisen valokuvan matriisirakenne.
 
 Digitaaliset kuvat erilaisine tallennusformaatteineen alkoivat yleistyä erilaisten kuvankäsittely- ja kuvanteko-ohjelmien kehityttyä. Digitaalisen kuva-aineiston määrä kasvoi 1980-luvulta alkaen, kun kuvanlukijat eli skannerit sekä digitaaliset valokuvauskamerat sekä myöhemmin digitaaliset videokamerat ilmestyivät kulutustavaramarkkinoille.
