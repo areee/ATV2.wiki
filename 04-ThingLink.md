@@ -30,10 +30,27 @@ Kuva kertoo enemmän kuin tuhat sanaa.
 * Katsoja pystyy hakemaan kuvasta lisätietoja oman mielenkiintonsa mukaan.
 * Kätevää esimerkiksi kauppakeskuksissa, liikenteen solmukohdissa, huvipuistoissa ja tapahtumissa, joissa ihmiset haluavat löytää tietyn kohteen suurelta alueelta.
 
-### Tuntitehtävä
+### Tuntitehtävä A
+Tampereen kartta vuorovaikutteiseksi. Lisää ThingLinkiin kuva Tampereen kartasta.
+![Tampereen keskustan kartta](https://github.com/areee/ATV2/blob/master/Tampereen%20kartta.PNG)
+1. Kirjaudu ThingLink-paveluun saamillasi tunnuksilla. Pidä tunnukset tallessa myöhempiä tunteja varten!
+2. Tuo Tampereen kartta kuva ThingLink palveluun.
+3. Muuta kuvan otsikko sellaiseksi, että käyttäjä ymmärtää mistä kuvassa on kysymys.
 
+### Tuntitehtävä B
+4. Tehtävänäsi on lisätä Tampereen keskustan karttaan tagejä eli vuorovaikutteisuuselementtejä, joilla lisätään kuvan mielenkiintoa. Voit itse valita, mistä asioista kerrot Tampereen kartan osalta. Kuvassasi täytyy olla kuitenkin vähintään seuraavat tagit:
+* Kuvaileva teksti kohteesta.
+* Valokuva kohteesta.
+* YouTube-video kohteesta.
+* Ääniraita kohteesta, joka alkaa soimaan mentäessä hiirellä tagin päälle.
+* Wikipedia-sisältötagi, joka kertoo kohteesta enemmän.
+* Sosiaalisen median tagi esimerkiksi facebookista, twitteristä tai linkedinistä.
+
+Kokeile myös erilaisten kuvakkeiden käyttämistä ja elementtiä, jossa ei ole kuvake on läpinäkyvä. Muuttakaa myös tietolaatikoiden taustaväriä, kokoa, tekstin ja kuvan välistä asettelua sekä aluetta, josta tagi tunnistetaan kuvassa.
 
 # Linkkejä
 1. [Kirjaudu ThingLinkiin](https://www.thinglink.com/login)
 2. [Lisää karttoja Kansalaisen karttapaikasta](https://asiointi.maanmittauslaitos.fi/karttapaikka/)
-3. [Video digikameran toiminnasta](https://www.youtube.com/watch?v=_qLV6Bk_Nwk)
+3. [Erilaisia tehosteääni löydät täältä](http://papunet.net/materiaalia/%C3%A4%C3%A4nipankki)
+4. [Video digikameran toiminnasta](https://www.youtube.com/watch?v=_qLV6Bk_Nwk)
+5. [Lista erikoistageista](https://www.thinglink.com/help/Rich%20Media%20Tags)
