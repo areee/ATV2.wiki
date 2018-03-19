@@ -1,0 +1,1 @@
+Videoita voi kuvata 360 kameralla.
