@@ -7,7 +7,7 @@ Todellisuusjatkumoilla kuvataan janan avulla todellisuuksia täydellisestä tode
 ![Milgramin malli todellisuusjatkumosta](https://github.com/areee/ATV2/blob/master/Laajennettu_todellisuus_5_milgram.png?raw=true)
 ### Todellinen maailma (Real reality, RR)
 * Maailma, jonka ihminen kokee arkipäiväisesti ja jatkuvasti todellisena.
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/O7ewdPZR-8M" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`
+<iframe width="560" height="315" src="https://www.youtube.com/embed/O7ewdPZR-8M" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 ### Lisätty todellisuus (Augmented reality)
 
