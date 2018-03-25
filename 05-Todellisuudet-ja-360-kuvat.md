@@ -45,3 +45,11 @@ Taivaanranta eli horisontti on raja, missä meri ja taivas kohtaavat, jos katsot
 Maapallolla taivaanpallon havaitsijan pään päällä oleva kohta on taivaanlaki eli zeniitti ja jalkojen alla oleva, "maan sisässä" oleva suunta nadiiri.
 ### Kulmakorkeus ja atsimuutti
 Jokin taivaankappale, esimerkiksi Aurinko, Kuu, planeetta tai tähti on tietyllä korkeudella ja tietyssä suunnassa, eli kappaleella on kulmakorkeus ja atsimuutti.
+### Kolmiulotteisuus
+![Kolmiulotteinen karteesinen koordinaatisto](https://github.com/areee/ATV2/blob/master/kolmiulotteinen%20koordinaatisto.png)
+Kolmiulotteisuus on tila, jossa paikka määritellään kolmen koordinaatin avulla. Yleisimmin käytetyssä suorakulmaisessa eli karteesisessa koordinaatistossa akselit ovat suorassa kulmassa toisiinsa nähden, ja niiden nimet ovat X (vaaka), Y (pysty) ja Z (syvyys).
+### Fotogrammetria
+Fotogrammetria on kohteiden kolmiulotteista mittausta kohteesta otetuilla valokuvilla. 
+* Samasta kohteesta otetaan vähintään kaksi valokuvaa, jolloin voidaan kuvista tunnistaa pintojen tarkkoja sijainteja.
+Kun kuvan mittakaava tiedetään, voidaan muodostaa tasoja ja pintoja. Näistä muodostuu kolmiulotteinen malli tietokonelaskennan avulla. Malli voidaan myöhemmin esimerkiksi tulostaa 3D-tulostimella.
+[Google Maps fotogrammetria Norssista](https://www.google.fi/maps/place/Tampere/@61.4803878,23.7966741,198a,35y,322.66h,39.43t/data=!3m1!1e3!4m5!3m4!1s0x468edf554593da5d:0x6adfe3bd1e0b22c0!8m2!3d61.4977524!4d23.7609535)
