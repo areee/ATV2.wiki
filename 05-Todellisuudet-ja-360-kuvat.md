@@ -65,3 +65,14 @@ Kun kuvan mittakaava tiedetään, voidaan muodostaa tasoja ja pintoja. Näistä 
 [Fotogrammetrialla 3D-malliksi](https://www.youtube.com/watch?v=kEcUPc55Efc)
 
 [Google Maps fotogrammetria Norssista](https://www.google.fi/maps/place/Tampere/@61.4803878,23.7966741,198a,35y,322.66h,39.43t/data=!3m1!1e3!4m5!3m4!1s0x468edf554593da5d:0x6adfe3bd1e0b22c0!8m2!3d61.4977524!4d23.7609535)
+
+# Tehtävänanto
+### Virtuaalikierros nuorisotila Nastassa.
+> Nuorisotila Nasta sijaitsee Pirkkalassa ja on kaikille nuorille tarkoitettu ajanviettopaikka.
+
+Tehtävänäsi on luoda virtuaalinen 360-kuviin perustuva kierros, jolla voi tutustua nuorisotila Nastaan ja siellä oleviin mahdollisuuksiin. Saat valmiiksi:
+1. Rakennuksen pohjapiirrustuksen, johon on merkitty numeroilla 360-kuvien kuvauspaikat ja kirjaimilla tavallisten "listätietokuvien" paikat.
+2. 360-kuvat numeroiduista pisteistä.
+3. Tavalliset kuvat erilaisista aktiviteeteistä.
+4. Kuvailutekstin nuorisotila Nastasta:
+> Nastassa voit pelailla lautapelejä, konsolipelejä, biljardia, pingistä, pöytäjalkapalloa ja monitoimisalissa vaikkapa futsalia. Nuorisotiloilta löytyy nuorten käyttöön kaksi tietokonetta, tv ja mankka. Aikaa voi viettää myös kahvitellen, ohjaajien ja kavereiden kanssa rupatellen sekä lehtiä lukien.
