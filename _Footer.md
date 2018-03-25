@@ -1,1 +1,1 @@
-Santeri Taskinen, 2018
+Santeri Taskinen ja Arttu Ylhävuori, 2018
