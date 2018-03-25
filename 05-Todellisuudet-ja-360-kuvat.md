@@ -54,5 +54,9 @@ Kolmiulotteisuus on tila, jossa paikka määritellään kolmen koordinaatin avul
 * Samasta kohteesta otetaan vähintään kaksi valokuvaa, jolloin voidaan kuvista tunnistaa pintojen tarkkoja sijainteja.
 Kun kuvan mittakaava tiedetään, voidaan muodostaa tasoja ja pintoja. Näistä muodostuu kolmiulotteinen malli tietokonelaskennan avulla. Malli voidaan myöhemmin esimerkiksi tulostaa 3D-tulostimella.
 
+> Fotogrammetriakuvia voi ottaa esimerkiksi droonilla tai normaalilla kameralla pienemmistä kohteista.
+![](https://github.com/areee/ATV2/blob/master/capitello.png)
+
 [Fotogrammetrialla 3D-malliksi](https://www.youtube.com/watch?v=kEcUPc55Efc)
+
 [Google Maps fotogrammetria Norssista](https://www.google.fi/maps/place/Tampere/@61.4803878,23.7966741,198a,35y,322.66h,39.43t/data=!3m1!1e3!4m5!3m4!1s0x468edf554593da5d:0x6adfe3bd1e0b22c0!8m2!3d61.4977524!4d23.7609535)
