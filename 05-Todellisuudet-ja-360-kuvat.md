@@ -24,6 +24,7 @@ Tieteen avulla ihminen on pyrkinyt muodostamaan yhä luotettavamman ja totuudenm
 Se on siis järjestelmä, jossa keinotekoista, tietokoneella tuotettua tietoa (kuva, ääni, video, teksti, GPS-informaatio) on lisätty näkymään todellisesta ympäristöstä.
 [Lisätty todellisuus Pepsi Max](https://www.youtube.com/watch?v=Go9rf9GmYpM)
 ### Lisätty virtuaalisuus (Augmented virtuality)
+![Lissu Liikenteenseuranta](https://github.com/areee/ATV2/blob/master/Lissu%20Liikenteenseuranta.PNG)
 * Tapahtuu virtuaalisessa ympäristössä ja katsellaan näyttöjen tai silmikkojen kautta.
 * Katseltu tapahtuma tai mallinnus on kuitenkin fyysisesti olemassa jossakin päin maailmankaikkeutta.
 [Lisätty virtuaalisuus New Horizon ohittaa Pluton](https://www.youtube.com/watch?v=VFC1fgdqamE)
