@@ -70,9 +70,15 @@ Kun kuvan mittakaava tiedetään, voidaan muodostaa tasoja ja pintoja. Näistä 
 ### Virtuaalikierros nuorisotila Nastassa.
 > Nuorisotila Nasta sijaitsee Pirkkalassa ja on kaikille nuorille tarkoitettu ajanviettopaikka.
 
-Tehtävänäsi on luoda virtuaalinen 360-kuviin perustuva kierros, jolla voi tutustua nuorisotila Nastaan ja siellä oleviin mahdollisuuksiin. Saat valmiiksi:
+Tehtävänäsi on luoda virtuaalinen 360-kuviin perustuva kierros, jolla voi tutustua nuorisotila Nastaan ja siellä oleviin mahdollisuuksiin etukäteen. Tavoitteena on innostaa kävijöitä tulemaan kavereidensa kanssa paikalle! Saat valmiiksi:
+
+![Nastan pohjapiirrustus kuvanumeroinnilla](https://github.com/areee/ATV2/blob/master/Pohjapiirrustus%20kuvanumeroinnilla.jpg)
 1. Rakennuksen pohjapiirrustuksen, johon on merkitty numeroilla 360-kuvien kuvauspaikat ja kirjaimilla tavallisten "listätietokuvien" paikat.
 2. 360-kuvat numeroiduista pisteistä.
 3. Tavalliset kuvat erilaisista aktiviteeteistä.
 4. Kuvailutekstin nuorisotila Nastasta:
 > Nastassa voit pelailla lautapelejä, konsolipelejä, biljardia, pingistä, pöytäjalkapalloa ja monitoimisalissa vaikkapa futsalia. Nuorisotiloilta löytyy nuorten käyttöön kaksi tietokonetta, tv ja mankka. Aikaa voi viettää myös kahvitellen, ohjaajien ja kavereiden kanssa rupatellen sekä lehtiä lukien.
+
+Lopputuloksesta tulee löytyä vähintään seuraavat asiat:
+* 360-kuvat ja siirtymiä niiden välillä. Aloita lisäämällä ensimmäisenä kuva numero 4.
+* 360-kuvien sisälle lisättyjä tageja, joista löytyy lisätietoa nuorisotilan mahdollisuuksista. Lisätietotagien tulee sisältää myös kuvia, linkkejä, ääntä, wikipediasivujan, jne. Voit itse päättää mitä tagejä lisäät.
