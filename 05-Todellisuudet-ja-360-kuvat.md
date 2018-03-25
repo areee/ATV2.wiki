@@ -12,7 +12,7 @@ Todellisuuskäsitys eli maailmankuva on laajin mahdollisin käsitys todellisuude
 
 Tieteen avulla ihminen on pyrkinyt muodostamaan yhä luotettavamman ja totuudenmukaisemman käsityksen todellisuudesta. Nykyaikaisen käsityksen mukaan pelkän logiikan ja matematiikan avulla ei voida todistaa mitään tosiasioihin ja todellisuuteen liittyvää, vaan todellisuutta tulee tutkia kokemuksen kautta.
 
-> Todellisuus on se, joka ei häviä silloin, kun lakkaat uskomasta siihen.
+> Todellisuus on se, joka ei häviä silloin, kun lakkaat uskomasta siihen. – Philip K. Dick.
 
 [Todellinen todellisuus jääkiekon hall of fame](https://www.youtube.com/watch?v=O7ewdPZR-8M)
 [Mainos todellinen todellisuus Ruotsissa](https://www.youtube.com/watch?v=nhspLX0_r6k)
