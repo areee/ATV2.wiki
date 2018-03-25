@@ -30,7 +30,7 @@ Se on siis järjestelmä, jossa keinotekoista, tietokoneella tuotettua tietoa (k
 [Lisätty virtuaalisuus New Horizon ohittaa Pluton](https://www.youtube.com/watch?v=VFC1fgdqamE)
 
 ### Virtuaalinen maailma (Virtual reality)
-
+![Virtuaalitodellisuus](https://github.com/areee/ATV2/blob/master/Virtuaalitodellisuus.jpg)
 * Virtuaalitodellisuus eli tekotodellisuus (keinotodellisuus, lumetodellisuus) on tietokonesimulaation tuottamien aistimusten avulla luotu keinotekoinen ympäristö. 
 Virtuaalitodellisuus voi joko pyrkiä simuloimaan jotakin todellista ympäristöä tai se voi luoda täysin kuvitteellisen ympäristön. Useimmat virtuaalitodellisuuden ympäristöt perustuvat lähes kokonaan visuaaliseen vaikutelmaan, joka luodaan joko tietokoneen näytölle, laajakankaalle tai erityiselle stereoskooppiselle katselulaitteelle. Joissakin simulointiympäristöissä käytetään lisäksi muita aistiärsykkeitä, kuten simuloitua äänimaailmaa tai tuntoaistiin perustuvia liikeärsykkeitä.
 [Virtuaalitodellisuus vesiliukumäki](https://www.youtube.com/watch?v=QKm-SOOMC4c)
