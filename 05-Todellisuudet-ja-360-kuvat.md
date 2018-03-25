@@ -74,11 +74,16 @@ Tehtävänäsi on luoda virtuaalinen 360-kuviin perustuva kierros, jolla voi tut
 
 ![Nastan pohjapiirrustus kuvanumeroinnilla](https://github.com/areee/ATV2/blob/master/Pohjapiirrustus%20kuvanumeroinnilla.jpg)
 1. Rakennuksen pohjapiirrustuksen, johon on merkitty numeroilla 360-kuvien kuvauspaikat ja kirjaimilla tavallisten "listätietokuvien" paikat.
-2. 360-kuvat numeroiduista pisteistä.
-3. Tavalliset kuvat erilaisista aktiviteeteistä.
+2. 360-kuvat numeroiduista pisteistä. [Löydät kuvat täältä!](https://drive.google.com/drive/folders/1MVBbrJLokIW0Efg_BSjwE-eBi_Wer13Q?usp=sharing)
+3. Tavalliset kuvat erilaisista aktiviteeteistä. [Löydät kuvat täältä!](https://drive.google.com/drive/folders/1MVBbrJLokIW0Efg_BSjwE-eBi_Wer13Q?usp=sharing)
 4. Kuvailutekstin nuorisotila Nastasta:
 > Nastassa voit pelailla lautapelejä, konsolipelejä, biljardia, pingistä, pöytäjalkapalloa ja monitoimisalissa vaikkapa futsalia. Nuorisotiloilta löytyy nuorten käyttöön kaksi tietokonetta, tv ja mankka. Aikaa voi viettää myös kahvitellen, ohjaajien ja kavereiden kanssa rupatellen sekä lehtiä lukien.
 
 Lopputuloksesta tulee löytyä vähintään seuraavat asiat:
 * 360-kuvat ja siirtymiä niiden välillä. Aloita lisäämällä ensimmäisenä kuva numero 4.
 * 360-kuvien sisälle lisättyjä tageja, joista löytyy lisätietoa nuorisotilan mahdollisuuksista. Lisätietotagien tulee sisältää myös kuvia, linkkejä, ääntä, wikipediasivujan, jne. Voit itse päättää mitä tagejä lisäät.
+
+# Linkkejä
+1. [Kirjaudu ThingLinkiin](https://www.thinglink.com/login)
+2. [Erilaisia tehosteääni löydät täältä](http://papunet.net/materiaalia/%C3%A4%C3%A4nipankki)
+3. [Lista erikoistageista](https://www.thinglink.com/help/Rich%20Media%20Tags)
