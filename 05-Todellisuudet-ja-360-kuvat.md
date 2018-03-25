@@ -34,3 +34,14 @@ Se on siis järjestelmä, jossa keinotekoista, tietokoneella tuotettua tietoa (k
 * Virtuaalitodellisuus eli tekotodellisuus (keinotodellisuus, lumetodellisuus) on tietokonesimulaation tuottamien aistimusten avulla luotu keinotekoinen ympäristö. 
 Virtuaalitodellisuus voi joko pyrkiä simuloimaan jotakin todellista ympäristöä tai se voi luoda täysin kuvitteellisen ympäristön. Useimmat virtuaalitodellisuuden ympäristöt perustuvat lähes kokonaan visuaaliseen vaikutelmaan, joka luodaan joko tietokoneen näytölle, laajakankaalle tai erityiselle stereoskooppiselle katselulaitteelle. Joissakin simulointiympäristöissä käytetään lisäksi muita aistiärsykkeitä, kuten simuloitua äänimaailmaa tai tuntoaistiin perustuvia liikeärsykkeitä.
 [Virtuaalitodellisuus vesiliukumäki](https://www.youtube.com/watch?v=QKm-SOOMC4c)
+# Termistöä
+### Taivaanpallo
+> Taivaanpallo on termi, jolla tarkoitetaan koko taivasta katsottuna niin, että kaikki taivaankappaleet on sijoitettu havaitsijaa ympäröivälle pallonkuorelle.
+
+Taivaanpallon käsite syntyy siitä, että maapallo, tai jokin muu havaintopaikka, muodostaa kuvitteellisen pallon keskipisteen ja kaikki taivaankappaleet sijaitsevat pallon kuvitteellisella kuorella.
+### Horisontti
+Taivaanranta eli horisontti on raja, missä meri ja taivas kohtaavat, jos katsotaan aivan aukealta paikalta kuten aavalta mereltä. 
+### Zeniitti ja nadiiri
+Maapallolla taivaanpallon havaitsijan pään päällä oleva kohta on taivaanlaki eli zeniitti ja jalkojen alla oleva, "maan sisässä" oleva suunta nadiiri.
+### Kulmakorkeus ja atsimuutti
+Jokin taivaankappale, esimerkiksi Aurinko, Kuu, planeetta tai tähti on tietyllä korkeudella ja tietyssä suunnassa, eli kappaleella on kulmakorkeus ja atsimuutti.
