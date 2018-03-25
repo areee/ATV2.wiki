@@ -18,6 +18,7 @@ Tieteen avulla ihminen on pyrkinyt muodostamaan yhä luotettavamman ja totuudenm
 
 [Mainos todellinen todellisuus Ruotsissa](https://www.youtube.com/watch?v=nhspLX0_r6k)
 ### Lisätty todellisuus (Augmented reality)
+![Pokemon Go](https://github.com/areee/ATV2/blob/master/Playing-Pokemon-Go-on-the-street-000099165129_Medium.jpg)
 * Viittaa näkymään, johon on lisätty tietokonegrafiikalla tuotettuja elementtejä ja jota käyttäjä tarkastelee läpikatseltavien (see-through) näyttöjen kautta.
 * Tapahtuu aina todellisessa maailmassa ja ympäristössä.
 Se on siis järjestelmä, jossa keinotekoista, tietokoneella tuotettua tietoa (kuva, ääni, video, teksti, GPS-informaatio) on lisätty näkymään todellisesta ympäristöstä.
@@ -27,9 +28,8 @@ Se on siis järjestelmä, jossa keinotekoista, tietokoneella tuotettua tietoa (k
 * Katseltu tapahtuma tai mallinnus on kuitenkin fyysisesti olemassa jossakin päin maailmankaikkeutta.
 [Lisätty virtuaalisuus New Horizon ohittaa Pluton](https://www.youtube.com/watch?v=VFC1fgdqamE)
 
-### Virtuaalinen maalima (Virtual reality)
+### Virtuaalinen maailma (Virtual reality)
 
-Yhdysvaltain laivaston sotilas harjoittelemassa laskuvarjohyppyä virtuaalitodellisuuteen perustuvalla simulointilaitteella.
 * Virtuaalitodellisuus eli tekotodellisuus (keinotodellisuus, lumetodellisuus) on tietokonesimulaation tuottamien aistimusten avulla luotu keinotekoinen ympäristö. 
 Virtuaalitodellisuus voi joko pyrkiä simuloimaan jotakin todellista ympäristöä tai se voi luoda täysin kuvitteellisen ympäristön. Useimmat virtuaalitodellisuuden ympäristöt perustuvat lähes kokonaan visuaaliseen vaikutelmaan, joka luodaan joko tietokoneen näytölle, laajakankaalle tai erityiselle stereoskooppiselle katselulaitteelle. Joissakin simulointiympäristöissä käytetään lisäksi muita aistiärsykkeitä, kuten simuloitua äänimaailmaa tai tuntoaistiin perustuvia liikeärsykkeitä.
 [Virtuaalitodellisuus vesiliukumäki](https://www.youtube.com/watch?v=QKm-SOOMC4c)
