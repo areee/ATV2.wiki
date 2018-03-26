@@ -1,6 +1,8 @@
 # Kolmiulotteisuus
 ### Määritelmä
+![Kolmiulotteinen karteesinen koordinaatisto](https://github.com/areee/ATV2/blob/master/kolmiulotteinen%20koordinaatisto.png)
 
+Kolmiulotteisuus on tila, jossa paikka määritellään kolmen koordinaatin avulla. Yleisimmin käytetyssä suorakulmaisessa eli karteesisessa koordinaatistossa akselit ovat suorassa kulmassa toisiinsa nähden, ja niiden nimet ovat X (vaaka), Y (pysty) ja Z (syvyys).
 ### Esimerkki
 
 # Videoiden kuvaaminen 360-kameralla
