@@ -83,6 +83,10 @@ Lopputuloksesta tulee löytyä vähintään seuraavat asiat:
 * 360-kuvat ja siirtymiä niiden välillä. Aloita lisäämällä ensimmäisenä kuva numero 4.
 * 360-kuvien sisälle lisättyjä tageja, joista löytyy lisätietoa nuorisotilan mahdollisuuksista. Lisätietotagien tulee sisältää myös kuvia, linkkejä, ääntä, wikipediasivujan, jne. Voit itse päättää mitä tagejä lisäät.
 
+Vinkkejä aloittamiseen:
+Aloita kuvien tuomisella ThingLinkiin seuraavasti:
+* Lataa kuvat [Google Drivestä](https://drive.google.com/drive/folders/1MVBbrJLokIW0Efg_BSjwE-eBi_Wer13Q?usp=sharing) omaan kansioosi N-levyllä, jotta voit ladata niitä helposti ThingLinkkiin.
+
 # Linkkejä
 1. [Kirjaudu ThingLinkiin](https://www.thinglink.com/login)
 2. [Erilaisia tehosteääni löydät täältä](http://papunet.net/materiaalia/%C3%A4%C3%A4nipankki)
