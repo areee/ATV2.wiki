@@ -25,9 +25,14 @@ Kuutio tai tila on kolmiulotteinen, sillä yhden pisteen määrittäminen tilast
 
 Kolmiulotteisuus on tila, jossa paikka määritellään kolmen koordinaatin avulla. Yleisimmin käytetyssä suorakulmaisessa eli karteesisessa koordinaatistossa akselit ovat suorassa kulmassa toisiinsa nähden, ja niiden nimet ovat X (vaaka), Y (pysty) ja Z (syvyys). Kokemusmaailmamme on yleensä kolmiulotteinen.
 
-### Esimerkki
-
 # Videoiden kuvaaminen 360-kameralla
+
+360-videot koostuvat peräkkäisistä 360-kuvista. Yksi 360-kuva on kaksiulotteinen, sillä pisteen määrittäminen kuvan pinnalta vaatii kaksiosaisen koordinaatin. Toisaalta kuva on myös katsottavissa "kaksiulotteisesti", kuten alla olevassa esimerkissä. 
+
+![](https://github.com/areee/ATV2/blob/master/4.JPG)
+
+360-ohjelma sijoittaa kuvan taivaanpallon sisäpinnalle, jolloin katsojan näkökenttä on rajaton, mutta liikkuminen kuvatussa maailmassa ei ole mahdollista.
+
 ### Hyödyt
 
 ### Kehitettävät puolet
