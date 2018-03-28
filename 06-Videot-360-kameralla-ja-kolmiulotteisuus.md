@@ -12,7 +12,8 @@ Jana on yksiulotteinen, sillä janalla oleva mikä tahansa piste voidaan määri
 ![](https://github.com/areee/ATV2/blob/master/yksiulotteisuus.png)
 
 ### Kaksiulotteisuus
-Neliön muotoinen pinta on kaksiulotteinen, sillä pisteen määrittäminen pinnalta vaatii **kaksiosaisen** koordinaatin.
+Neliön muotoinen pinta on kaksiulotteinen, sillä pisteen määrittäminen pinnalta vaatii **kaksiosaisen** koordinaatin. Mikä peli on kyseessä?
+
 ![](https://github.com/areee/ATV2/blob/master/GTA1.jpg)
 
 ### Kolmiulotteisuus
