@@ -1,18 +1,22 @@
 # Ulottuvuudet
-Ulottuuvuudet voidaan määritellä sen kuvaamiseen tarvittavien pisteiden määrällä. Tästä on kysymys, kun puhutaan esimerkiksi 3D:stä. Silloin tarvitaan kolme pistettä yhden koordinaatin määrittämiseen.
+Ulottuuvuudet voidaan määritellä tietyn pisteen kuvaamiseen tarvittavien koordinaattien **määrällä**. Tästä on kysymys, kun puhutaan esimerkiksi 3D:stä. Silloin tarvitaan kolme pistettä yhden koordinaatin määrittämiseen.
+
 ![Ulottuvuudet](https://github.com/areee/ATV2/blob/master/Ulottuvuudet.PNG)
+
 ### Nollaulotteisuus
+Piste on nollaulotteinen, sillä pisteen "sisällä" ei voi liikkua, eikä pisteen sisälle voida määritellä erillisiä koordinaatteja.
 
 ### Yksiulotteisuus
+Jana on yksiulotteinen, sillä janalla oleva mikä tahansa piste voidaan määritellä **yhden **numeron eli koordinaatin avulla.
 
 ### Kaksiulotteisuus
+Neliön muotoinen pinta on kaksiulotteinen, sillä pisteen määrittäminen pinnalta vaatii **kaksiosaisen **koordinaatin.
 
 ### Kolmiulotteisuus
+Kuutio tai tila on kolmiulotteinen, sillä yhden pisteen määrittäminen tilasta vaatii **kolmiosaisen **koordinaatin.
 ![Kolmiulotteinen karteesinen koordinaatisto](https://github.com/areee/ATV2/blob/master/kolmiulotteinen%20koordinaatisto.png)
 
 Kolmiulotteisuus on tila, jossa paikka määritellään kolmen koordinaatin avulla. Yleisimmin käytetyssä suorakulmaisessa eli karteesisessa koordinaatistossa akselit ovat suorassa kulmassa toisiinsa nähden, ja niiden nimet ovat X (vaaka), Y (pysty) ja Z (syvyys). Kokemusmaailmamme on yleensä kolmiulotteinen.
-
-Kaksiulotteisuus: Edellisestä kuvasta poistetaan syvyys (Z). Kaksiulotteisissa kuvissa syvyys voidaan korvata perspektiivillä, joka on aina illuusio eli aivojen kuvittelema harha. 
 
 ### Esimerkki
 
