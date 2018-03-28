@@ -15,6 +15,8 @@ Neliön muotoinen pinta on kaksiulotteinen, sillä pisteen määrittäminen pinn
 
 ### Kolmiulotteisuus
 Kuutio tai tila on kolmiulotteinen, sillä yhden pisteen määrittäminen tilasta vaatii **kolmiosaisen **koordinaatin.
+![](https://github.com/areee/ATV2/blob/master/kolmiulotteisuus.jpg)
+
 ![Kolmiulotteinen karteesinen koordinaatisto](https://github.com/areee/ATV2/blob/master/kolmiulotteinen%20koordinaatisto.png)
 
 Kolmiulotteisuus on tila, jossa paikka määritellään kolmen koordinaatin avulla. Yleisimmin käytetyssä suorakulmaisessa eli karteesisessa koordinaatistossa akselit ovat suorassa kulmassa toisiinsa nähden, ja niiden nimet ovat X (vaaka), Y (pysty) ja Z (syvyys). Kokemusmaailmamme on yleensä kolmiulotteinen.
