@@ -11,6 +11,7 @@ Jana on yksiulotteinen, sillä janalla oleva mikä tahansa piste voidaan määri
 
 ### Kaksiulotteisuus
 Neliön muotoinen pinta on kaksiulotteinen, sillä pisteen määrittäminen pinnalta vaatii **kaksiosaisen **koordinaatin.
+![](https://github.com/areee/ATV2/blob/master/GTA1.jpg)
 
 ### Kolmiulotteisuus
 Kuutio tai tila on kolmiulotteinen, sillä yhden pisteen määrittäminen tilasta vaatii **kolmiosaisen **koordinaatin.
