@@ -53,3 +53,6 @@ Uutiset: [MTV3](https://youtu.be/jNxh21jX4Ho?t=2m55s)
 * Mitä erityisseikkoja tulisi ottaa huomioon 360 videota editoitaessa ja kuvattaessa?
 * Millaisia vaatimuksia 360 videoiden tuottaminen aiheuttaa kuvauskalustolle tai editointikalustolle?
 * Missä 360 videoita voi hyödyntää ja julkaista.
+
+Linkkejä:
+1. [Tulevaisuuden informaatioähky?](https://www.youtube.com/watch?v=YJg02ivYzSs&feature=youtu.be )
