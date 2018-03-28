@@ -39,13 +39,13 @@ Kolmiulotteisuus on tila, jossa paikka määritellään kolmen koordinaatin avul
 ### Esimerkki 360-videosta
 Uutiset: [MTV3](https://youtu.be/jNxh21jX4Ho?t=2m55s)
 
-### Kehitettävät puolet
-
+Mitä hyötyä tai haittaa? Voisiko tästä olla television pelastajaksi? Miten valvontakamerat voisivat hyödyntää 360-teknologiaa?
 
 # Kokeillaan 360 kameraa
 1. Otetaan videota oppilaiden keskustelusta kulmikkaan pöydän ympärillä.
 2. Tarkastellaan videota yhdessä koneelta:
 * Muutetaan orientaatiota videon käydessä.
+
 3. Keskustellaan yhdessä:
 * Mitä eroa 360 videossa on verrattuna normaaliin videoon. 
 * Onko käyttäjä enää vain videokuvan vastaanottaja?
