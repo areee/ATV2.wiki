@@ -36,7 +36,8 @@ Kolmiulotteisuus on tila, jossa paikka määritellään kolmen koordinaatin avul
 > Täydellinen kolmiulotteisuus vaatii kyvyn "liikkua" mallinnetussa maailmassa.
 ![](https://github.com/areee/ATV2/blob/master/photogrammetry.gif)
 
-### Hyödyt
+### Esimerkki 360-videosta
+Uutiset: [MTV3](https://youtu.be/jNxh21jX4Ho?t=2m55s)
 
 ### Kehitettävät puolet
 
