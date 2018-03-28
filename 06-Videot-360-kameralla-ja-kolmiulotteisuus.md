@@ -9,12 +9,15 @@ Piste on nollaulotteinen, sillä pisteen "sisällä" ei voi liikkua, eikä piste
 ### Yksiulotteisuus
 Jana on yksiulotteinen, sillä janalla oleva mikä tahansa piste voidaan määritellä **yhden** numeron eli koordinaatin avulla.
 
+![](https://github.com/areee/ATV2/blob/master/yksiulotteisuus.png)
+
 ### Kaksiulotteisuus
 Neliön muotoinen pinta on kaksiulotteinen, sillä pisteen määrittäminen pinnalta vaatii **kaksiosaisen** koordinaatin.
 ![](https://github.com/areee/ATV2/blob/master/GTA1.jpg)
 
 ### Kolmiulotteisuus
-Kuutio tai tila on kolmiulotteinen, sillä yhden pisteen määrittäminen tilasta vaatii **kolmiosaisen** koordinaatin.
+Kuutio tai tila on kolmiulotteinen, sillä yhden pisteen määrittäminen tilasta vaatii **kolmiosaisen** koordinaatin. Tässä kuvassa se voisi olla esimerkiksi pelihahmon paikka.
+
 ![](https://github.com/areee/ATV2/blob/master/kolmiulotteisuus.jpg)
 
 ![Kolmiulotteinen karteesinen koordinaatisto](https://github.com/areee/ATV2/blob/master/kolmiulotteinen%20koordinaatisto.png)
