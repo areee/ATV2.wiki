@@ -56,3 +56,4 @@ Mitä hyötyä tai haittaa? Voisiko tästä olla television pelastajaksi? Miten 
 
 Linkkejä:
 1. [Tulevaisuuden informaatioähky?](https://www.youtube.com/watch?v=YJg02ivYzSs&feature=youtu.be )
+2. [Fotogrammetriaa ilmaisella ohjelmalla](https://www.3dflow.net/technology/documents/3df-zephyr-tutorials/convert-photos-3d-models-3df-zephyr/)
