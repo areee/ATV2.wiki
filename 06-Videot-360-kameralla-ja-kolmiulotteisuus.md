@@ -1,4 +1,6 @@
 # Ulottuvuudet
+Ulottuuvuudet voidaan määritellä sen kuvaamiseen tarvittavien pisteiden määrällä. Tästä on kysymys, kun puhutaan esimerkiksi 3D:stä. Silloin tarvitaan kolme pistettä yhden koordinaatin määrittämiseen.
+![Ulottuvuudet](https://github.com/areee/ATV2/blob/master/Ulottuvuudet.PNG)
 ### Nollaulotteisuus
 
 ### Yksiulotteisuus
