@@ -7,7 +7,7 @@ Ulottuuvuudet voidaan määritellä tietyn pisteen kuvaamiseen tarvittavien koor
 Piste on nollaulotteinen, sillä pisteen "sisällä" ei voi liikkua, eikä pisteen sisälle voida määritellä erillisiä koordinaatteja.
 
 ### Yksiulotteisuus
-Jana on yksiulotteinen, sillä janalla oleva mikä tahansa piste voidaan määritellä **yhden** numeron eli koordinaatin avulla.
+Jana on yksiulotteinen, sillä janalla oleva mikä tahansa piste voidaan määritellä **yhden** numeron eli koordinaatin avulla. Tässä pelissä kaikki toimii yksiulotteisesti yhden koordinaatin avulla janalla:
 
 ![](https://github.com/areee/ATV2/blob/master/yksiulotteisuus.png)
 
