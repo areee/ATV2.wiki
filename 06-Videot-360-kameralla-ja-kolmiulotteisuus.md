@@ -33,6 +33,9 @@ Kolmiulotteisuus on tila, jossa paikka määritellään kolmen koordinaatin avul
 
 360-ohjelma sijoittaa kuvan taivaanpallon sisäpinnalle, jolloin katsojan näkökenttä on rajaton, mutta liikkuminen kuvatussa maailmassa ei ole mahdollista.
 
+> Täydellinen kolmiulotteisuus vaatii kyvyn "liikkua" mallinnetussa maailmassa.
+![](https://github.com/areee/ATV2/blob/master/photogrammetry.gif)
+
 ### Hyödyt
 
 ### Kehitettävät puolet
