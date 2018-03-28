@@ -7,14 +7,14 @@ Ulottuuvuudet voidaan määritellä tietyn pisteen kuvaamiseen tarvittavien koor
 Piste on nollaulotteinen, sillä pisteen "sisällä" ei voi liikkua, eikä pisteen sisälle voida määritellä erillisiä koordinaatteja.
 
 ### Yksiulotteisuus
-Jana on yksiulotteinen, sillä janalla oleva mikä tahansa piste voidaan määritellä **yhden **numeron eli koordinaatin avulla.
+Jana on yksiulotteinen, sillä janalla oleva mikä tahansa piste voidaan määritellä **yhden** numeron eli koordinaatin avulla.
 
 ### Kaksiulotteisuus
-Neliön muotoinen pinta on kaksiulotteinen, sillä pisteen määrittäminen pinnalta vaatii **kaksiosaisen **koordinaatin.
+Neliön muotoinen pinta on kaksiulotteinen, sillä pisteen määrittäminen pinnalta vaatii **kaksiosaisen** koordinaatin.
 ![](https://github.com/areee/ATV2/blob/master/GTA1.jpg)
 
 ### Kolmiulotteisuus
-Kuutio tai tila on kolmiulotteinen, sillä yhden pisteen määrittäminen tilasta vaatii **kolmiosaisen **koordinaatin.
+Kuutio tai tila on kolmiulotteinen, sillä yhden pisteen määrittäminen tilasta vaatii **kolmiosaisen** koordinaatin.
 ![](https://github.com/areee/ATV2/blob/master/kolmiulotteisuus.jpg)
 
 ![Kolmiulotteinen karteesinen koordinaatisto](https://github.com/areee/ATV2/blob/master/kolmiulotteinen%20koordinaatisto.png)
